@@ -1,3 +1,2 @@
 # Dew Point Calculator
-
-An iPhone-friendly progressive web app for comparing indoor and outdoor dew points and evaluating ventilation for moisture reduction.
+Upload all files to the root of a public GitHub repository. In Settings > Pages select Deploy from a branch, main, / (root), and Save. Open the resulting HTTPS URL in Safari, Share > Add to Home Screen. Allow location when using local weather; otherwise enter values manually. Automatic refresh occurs on launch after a successful weather lookup. Weather requires connectivity and Open-Meteo availability. Offline shell requires an initial successful online visit. Open-Meteo free endpoint is intended for non-commercial use.
